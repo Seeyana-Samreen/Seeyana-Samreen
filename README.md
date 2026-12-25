@@ -1,113 +1,108 @@
-<!-- SEЕYANA SAMREEN | GITHUB PROFILE README -->
+# Hey, I'm Seeyana Samreen 👋
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=07120E&height=210&section=header&text=SEEYANA%20SAMREEN&fontSize=42&fontColor=E8F5EF&fontAlignY=42&desc=ENGINEERING%20IDEAS%20INTO%20EXPERIENCES&descSize=12&descColor=34D399&descAlignY=65" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1713&height=190&section=header&text=SEEYANA%20SAMREEN&fontSize=40&fontColor=E8F5EF&fontAlignY=40&desc=CREATIVE%20TECHNOLOGY%20%7C%20AI%20%7C%20DEVELOPMENT&descSize=12&descColor=34D399&descAlignY=65"/>
 
-<br/>
+**CSE Student | AI Enthusiast | UI/UX & Frontend Developer**
 
-**Computer Science · Artificial Intelligence · Creative Development**
+*Building thoughtful digital experiences at the intersection of technology and creativity.*
 
-<br/>
-
-Building at the intersection of **logic, intelligence and design.**
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GITHUB-07120E?style=flat-square&logo=github&logoColor=34D399)](https://github.com/Seeyana-Samreen)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-07120E?style=flat-square&logo=linkedin&logoColor=34D399)](https://www.linkedin.com/in/seeyana-samreen-987570323/)
+[![GitHub](https://img.shields.io/badge/GitHub-0B1713?style=flat-square&logo=github&logoColor=34D399)](https://github.com/Seeyana-Samreen)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1713?style=flat-square&logo=linkedin&logoColor=34D399)](https://www.linkedin.com/in/seeyana-samreen-987570323/)
 
 </div>
 
-<br/>
+---
 
-## 01 — THE PERSON BEHIND THE CODE
+## ✦ About Me
 
-I'm Seeyana, a Computer Science engineering student interested in building technology that feels as thoughtful as it functions.
+I'm a Computer Science engineering student passionate about exploring the possibilities of technology and creative problem-solving.
 
-From experimenting with intelligent systems to crafting interactive interfaces, I enjoy exploring different dimensions of software development.
+I enjoy building applications, experimenting with artificial intelligence and transforming ideas into intuitive digital experiences.
 
-I don't see technology and creativity as separate disciplines. I see them as two ways of solving the same problem.
-
-`CURIOUS BY NATURE` · `BUILDER BY CHOICE` · `ALWAYS EVOLVING`
+- Exploring Artificial Intelligence and Machine Learning.
+- Developing interactive and responsive web applications.
+- Designing intuitive interfaces and user experiences.
+- Experimenting with creative technology and emerging ideas.
 
 ---
 
-## 02 — MY TECHNICAL UNIVERSE
+## ✦ Tech Stack & Toolkit
 
-*The tools, languages and disciplines shaping my work.*
+*Technologies I use, explore and create with.*
 
-**01 / PROGRAMMING**
+**01. Programming Languages**
 
-![Python](https://img.shields.io/badge/Python-10251C?style=for-the-badge&logo=python&logoColor=34D399)
-![Java](https://img.shields.io/badge/Java-10251C?style=for-the-badge&logo=openjdk&logoColor=34D399)
+![Python](https://img.shields.io/badge/Python-10251C?style=for-the-badge&logo=python&logoColor=6EE7B7)
+![Java](https://img.shields.io/badge/Java-10251C?style=for-the-badge&logo=openjdk&logoColor=6EE7B7)
 
-**02 / WEB ENGINEERING**
+**02. Web Development**
 
-![HTML5](https://img.shields.io/badge/HTML5-10251C?style=for-the-badge&logo=html5&logoColor=34D399)
-![CSS3](https://img.shields.io/badge/CSS3-10251C?style=for-the-badge&logo=css3&logoColor=34D399)
-![JavaScript](https://img.shields.io/badge/JavaScript-10251C?style=for-the-badge&logo=javascript&logoColor=34D399)
+![HTML5](https://img.shields.io/badge/HTML5-10251C?style=for-the-badge&logo=html5&logoColor=6EE7B7)
+![CSS3](https://img.shields.io/badge/CSS3-10251C?style=for-the-badge&logo=css3&logoColor=6EE7B7)
+![JavaScript](https://img.shields.io/badge/JavaScript-10251C?style=for-the-badge&logo=javascript&logoColor=6EE7B7)
 
-**03 / DATA & DATABASES**
+**03. Database & Data**
 
-![MySQL](https://img.shields.io/badge/MySQL-10251C?style=for-the-badge&logo=mysql&logoColor=34D399)
+![MySQL](https://img.shields.io/badge/MySQL-10251C?style=for-the-badge&logo=mysql&logoColor=6EE7B7)
 
-**04 / DESIGN & WORKFLOW**
+**04. AI & Intelligent Systems**
 
-![Figma](https://img.shields.io/badge/Figma-10251C?style=for-the-badge&logo=figma&logoColor=34D399)
-![Git](https://img.shields.io/badge/Git-10251C?style=for-the-badge&logo=git&logoColor=34D399)
-![GitHub](https://img.shields.io/badge/GitHub-10251C?style=for-the-badge&logo=github&logoColor=34D399)
+`Artificial Intelligence` · `Machine Learning` · `Generative AI`
 
-**AREAS OF EXPLORATION**
+**05. Design & Development Tools**
 
-`ARTIFICIAL INTELLIGENCE` / `MACHINE LEARNING` / `UI/UX` / `CREATIVE TECHNOLOGY`
+![Figma](https://img.shields.io/badge/Figma-10251C?style=for-the-badge&logo=figma&logoColor=6EE7B7)
+![Git](https://img.shields.io/badge/Git-10251C?style=for-the-badge&logo=git&logoColor=6EE7B7)
+![GitHub](https://img.shields.io/badge/GitHub-10251C?style=for-the-badge&logo=github&logoColor=6EE7B7)
 
 ---
 
-## 03 — SELECTED CREATIONS
+## ✦ Featured Projects
 
-*Some ideas are better understood when they're built.*
+*Turning concepts into meaningful digital experiences.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**01 / SeQure**
+### ◈ SeQure
 
-`CYBERSECURITY` `JAVA FULL STACK`
+**Cybersecurity & Full-Stack Development**
 
-A digital safety platform exploring online fraud awareness, scam assessment and payment protection.
+A digital safety platform focused on online fraud awareness, scam assessment and payment protection.
 
 </td>
 <td width="50%" valign="top">
 
-**02 / VISIONFORGE**
+### ◈ VISIONFORGE
 
-`ARTIFICIAL INTELLIGENCE` `IMAGE GENERATION`
+**AI & Image Generation**
 
-An image-generation framework exploring creative control through style, colour, lighting and visual attributes.
+An image-generation framework exploring creative control through visual styles, colours, lighting and other image attributes.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**03 / CRIMSON DRIVE**
+### ◈ Crimson Drive
 
-`FRONTEND` `INTERACTIVE DESIGN`
+**Interactive Frontend Experience**
 
-A cinematic BMW-inspired configurator featuring customisation, interactive showroom experiences and dynamic transitions.
+A BMW-inspired interactive configurator featuring vehicle customisation, immersive showroom visuals and cinematic transitions.
 
-[Explore project ↗](https://github.com/Seeyana-Samreen/crimson-drive)
+[Explore repository ↗](https://github.com/Seeyana-Samreen/crimson-drive)
 
 </td>
 <td width="50%" valign="top">
 
-**04 / DIGITAL EXPERIENCES**
+### ◈ Creative Interfaces
 
-`UI/UX` `WEB DESIGN`
+**UI/UX & Digital Experiences**
 
-Exploring visual storytelling, interface design and immersive digital experiences through independent creative projects.
+Independent design explorations focused on visual storytelling, intuitive interfaces and thoughtful digital experiences.
 
 </td>
 </tr>
@@ -115,40 +110,38 @@ Exploring visual storytelling, interface design and immersive digital experience
 
 ---
 
-## 04 — THE GITHUB LOG
+## ✦ GitHub Insights
 
-*An evolving record of experiments, contributions and development.*
+*Every contribution is part of the journey.*
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Seeyana-Samreen&show_icons=true&hide_border=true&bg_color=07120E&title_color=34D399&icon_color=34D399&text_color=DAE9E0&ring_color=34D399" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Seeyana-Samreen&show_icons=true&hide_border=true&bg_color=0B1713&title_color=34D399&icon_color=34D399&text_color=E8F5EF"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Seeyana-Samreen&layout=compact&hide_border=true&bg_color=07120E&title_color=34D399&text_color=DAE9E0" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Seeyana-Samreen&layout=compact&hide_border=true&bg_color=0B1713&title_color=34D399&text_color=E8F5EF"/>
 
 <br/><br/>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Seeyana-Samreen&bg_color=07120E&color=DAE9E0&line=34D399&point=6EE7B7&area=true&hide_border=true" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Seeyana-Samreen&bg_color=0B1713&color=E8F5EF&line=34D399&point=6EE7B7&area=true&hide_border=true"/>
 
 </div>
 
 ---
 
-## 05 — BEYOND THE TERMINAL
+## ✦ Beyond the Code
 
-I find inspiration in the details — the structure of a well-designed interface, the elegance of a simple solution and the possibilities hidden inside an ambitious idea.
+I believe great technology isn't just about what works — it's also about how people experience it.
 
-I enjoy combining engineering with aesthetics and turning abstract concepts into tangible experiences.
+I'm fascinated by the intersection of engineering, aesthetics and innovation, where logical thinking meets creative expression.
 
-**My approach:** Understand deeply. Design thoughtfully. Build intentionally.
+**Think. Design. Build. Refine. Repeat.**
 
 ---
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=07120E&height=110&section=footer&text=THINK%20BEYOND%20THE%20ORDINARY.&fontSize=19&fontColor=34D399&fontAlignY=48&desc=SEЕYANA%20SAMREEN%20%C2%B7%20CREATIVE%20TECHNOLOGY&descSize=10&descColor=DAE9E0&descAlignY=72" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1713&height=100&section=footer&text=LET'S%20CREATE%20SOMETHING%20MEANINGFUL.&fontSize=16&fontColor=34D399&fontAlignY=55"/>
 
-<br/>
-
-<sub>DESIGNED WITH CURIOSITY. BUILT WITH PURPOSE.</sub>
+*Distinctive ideas. Thoughtful execution.*
 
 </div>
