@@ -1,4 +1,4 @@
-# SEeyana Samreen | Developer & Creative Technologist
+# Seeyana Samreen | Developer & Creative Technologist
 
 <div align="center">
 
